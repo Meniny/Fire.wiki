@@ -1,1 +1,1 @@
-Copyright © 2017年 Meniny. All rights reserved.
+Copyright © 2017 Meniny. All rights reserved.
