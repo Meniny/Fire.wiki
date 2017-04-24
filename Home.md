@@ -15,11 +15,6 @@
   </a>
 </p>
 
-***
-
-* [Introduction in English](#Introduction)
-* [中文介绍](#中文介绍)
-
 # Introduction
 
 ## What's this?
