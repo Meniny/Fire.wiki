@@ -56,3 +56,9 @@ f.cancel {
    print("Canceled")
 }
 ```
+
+Use `FireDispatch` if you want to send requests synchronously:
+
+```swift
+let f = Fire.build(HTTPMethod: .GET, url: api.stringValue, timeout: timeout, dispatch: dispatch)
+```
